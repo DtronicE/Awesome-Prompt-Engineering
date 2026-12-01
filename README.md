@@ -305,6 +305,7 @@ These papers established the core concepts that modern prompt engineering builds
 | **DSPy** | Multiple optimizers (MIPROv2, BootstrapFewShot, COPRO) for automatic prompt tuning. ~22K+ ⭐ | [GitHub](https://github.com/stanfordnlp/dspy) |
 | **TextGrad** | Automatic differentiation via text (Stanford). ~2K+ ⭐ | [GitHub](https://github.com/zou-group/textgrad) |
 | **OPRO** | Google DeepMind's optimization by prompting. | [GitHub](https://github.com/google-deepmind/opro) |
+| **TokenSieve** | Local-first desktop app and CLI for reducing prompt and document token usage, with selectable strategies, inspectable diffs, token counts, and heuristic constraint checks. | [GitHub](https://github.com/DtronicE/TokenSieve) |
 
 ### Red Teaming and Prompt Security
 
